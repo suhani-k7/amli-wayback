@@ -1,0 +1,25 @@
+{
+  "site": "neouat.axismaxlife.com_pension-plans",
+  "url": "https://neouat.axismaxlife.com/pension-plans",
+  "date": "2026-12-24",
+  "capturedAt": "2026-12-24T06:36:42.322186+00:00",
+  "statusCode": 200,
+  "capturedResourcesCount": 10,
+  "failedResourcesCount": 1,
+  "failedResources": {
+    "https://5023405db342.w.hcaptcha.com/logo.png": "Body read error: Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier"
+  },
+  "resourceMap": {
+    "https://captcha.perfdrive.com/captcha-public/css/shieldsquare_styles.min.css": "resources/css/shieldsquare_styles_min_40679d81edb55561.css",
+    "https://captcha.perfdrive.com/captcha-public/images/ss_captcha.png": "resources/img/ss_captcha_ff885f53fd6b05af.png",
+    "https://hcaptcha.com/1/api.js?recaptchacompat=off": "resources/js/api_448ba43c95f9fbc8.js",
+    "https://fonts.googleapis.com/css?family=Lato": "resources/css/css_8518689457ec3e7b.css",
+    "https://cdn.perfdrive.com/aperture/aperture.js": "resources/js/aperture_662c39a8d80ad36a.js",
+    "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2": "resources/fonts/S6uyw4BMUTPHjx4wXiWtFCc_23f7c01d806c2855.woff2",
+    "https://cas.avalon.perfdrive.com/jsdata?": "resources/other/jsdata_6a42e95368151108.txt",
+    "https://e4d26ccc7348.w.hcaptcha.com/logo.png": "resources/img/logo_a2249e81d303d785.png",
+    "https://api.hcaptcha.com/checksiteconfig?v=e1bb21152518b434fb80779c3a38262d90abcbeb&host=validate.perfdrive.com&sitekey=ae73173b-7003-44e0-bc87-654d0dab8b75&sc=1&swa=1&spst=1": "resources/other/checksiteconfig_fe1546bb73b8b895.json",
+    "https://newassets.hcaptcha.com/c/510be2952da3023b65c2f728805daa0fdf8ff4c16e0557a733bdc495ee73b669/hsw.js": "resources/js/hsw_a357dc50238f49dd.js"
+  },
+  "indexHtmlGridFsId": "/home/runner/work/amli-wayback/amli-wayback/archive/neouat.axismaxlife.com_pension-plans/2026-12-24/index.html"
+}
