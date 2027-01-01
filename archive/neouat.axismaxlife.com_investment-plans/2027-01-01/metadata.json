@@ -1,0 +1,25 @@
+{
+  "site": "neouat.axismaxlife.com_investment-plans",
+  "url": "https://neouat.axismaxlife.com/investment-plans",
+  "date": "2027-01-01",
+  "capturedAt": "2027-01-01T07:30:56.008457+00:00",
+  "statusCode": 200,
+  "capturedResourcesCount": 10,
+  "failedResourcesCount": 1,
+  "failedResources": {
+    "https://3836522fced8.w.hcaptcha.com/logo.png": "Body read error: Response.body: Protocol error (Network.getResponseBody): No data found for resource with given identifier"
+  },
+  "resourceMap": {
+    "https://captcha.perfdrive.com/captcha-public/css/shieldsquare_styles.min.css": "resources/css/shieldsquare_styles_min_40679d81edb55561.css",
+    "https://captcha.perfdrive.com/captcha-public/images/ss_captcha.png": "resources/img/ss_captcha_ff885f53fd6b05af.png",
+    "https://hcaptcha.com/1/api.js?recaptchacompat=off": "resources/js/api_448ba43c95f9fbc8.js",
+    "https://fonts.googleapis.com/css?family=Lato": "resources/css/css_8518689457ec3e7b.css",
+    "https://cdn.perfdrive.com/aperture/aperture.js": "resources/js/aperture_662c39a8d80ad36a.js",
+    "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXiWtFCc.woff2": "resources/fonts/S6uyw4BMUTPHjx4wXiWtFCc_23f7c01d806c2855.woff2",
+    "https://b94f3562eddc.w.hcaptcha.com/logo.png": "resources/img/logo_bee4d51db4fc1697.png",
+    "https://cas.avalon.perfdrive.com/jsdata?": "resources/other/jsdata_6a42e95368151108.txt",
+    "https://api.hcaptcha.com/checksiteconfig?v=92a7232b01b2bdaccf053f62773e278fa43010c5&host=validate.perfdrive.com&sitekey=ae73173b-7003-44e0-bc87-654d0dab8b75&sc=1&swa=1&spst=1": "resources/other/checksiteconfig_74ba4bcb9abc07c6.json",
+    "https://newassets.hcaptcha.com/c/d9b094541c53539b4f822b0468052f232a8b67e25d9e91e1be41813052f47402/hsw.js": "resources/js/hsw_9edc5db6754eca78.js"
+  },
+  "indexHtmlGridFsId": "/home/runner/work/amli-wayback/amli-wayback/archive/neouat.axismaxlife.com_investment-plans/2027-01-01/index.html"
+}
